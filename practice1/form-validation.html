@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Simple Form</title>
+  <style>
+    body { font-family: Arial; margin: 40px; }
+    input { display: block; margin: 10px 0; padding: 8px; }
+    .msg { height: 16px; font-size: 14px; }
+    .ok { color: green; }
+    .bad { color: red; }
+  </style>
+</head>
+<body>
+<h2>Форма проверки</h2>
+<form id="form">
+  <input id="name" placeholder="Имя">
+  <div id="nameMsg" class="msg"></div>
+
+  <input id="email" placeholder="Email">
+  <div id="emailMsg" class="msg"></div>
+
+  <input id="password" type="password" placeholder="Пароль (мин. 6)">
+  <div id="passMsg" class="msg"></div>
+
+  <button type="submit" id="submitBtn">Отправить</button>
+  <button type="button" id="clearBtn">Очистить</button>
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>
